@@ -1,0 +1,6 @@
+baseURL = "http://localhost:1313/"
+locale = "zh-CN"
+title = "我的小博客"
+theme = "PaperMod"
+
+
