@@ -16,7 +16,7 @@ disableSpecial1stPost = false
 
 homeInfoParams = {
     Title = "欢迎来到我的博客",
-    Content = "这里用来写文章"
+    Content = "欢迎来到我的技术博客，这里分享3D打印、单片机、硬件DIY和编程相关的知识和经验"
 }
 
 [menu]
@@ -32,3 +32,7 @@ weight = 2
 name = "分类"
 url = "/categories/"
 weight = 3
+[[menu.main]]
+name = "搜索"
+url = "/search/"
+weight = 4
