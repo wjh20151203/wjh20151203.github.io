@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://wjh20151203.github.io/posts/</loc>
     <lastmod>2026-12-25T19:44:30+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</loc>
+    <loc>https://wjh20151203.github.io/posts/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</loc>
     <lastmod>2026-12-25T19:44:30+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://wjh20151203.github.io/</loc>
     <lastmod>2026-12-25T19:44:30+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://wjh20151203.github.io/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://wjh20151203.github.io/tags/</loc>
   </url><url>
-    <loc>http://localhost:1313/search/</loc>
+    <loc>https://wjh20151203.github.io/search/</loc>
   </url>
 </urlset>
