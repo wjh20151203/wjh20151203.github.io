@@ -1,0 +1,16 @@
+.first-entry {
+  min-height: unset !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.first-entry .home-info {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+.main-content > div:first-child {
+  margin-bottom: 0 !important;
+}
+.post-list {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}

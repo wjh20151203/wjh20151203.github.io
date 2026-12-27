@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>发热膜 on 我的博客</title>
+    <link>http://localhost:1313/tags/%E5%8F%91%E7%83%AD%E8%86%9C/</link>
+    <description>Recent content in 发热膜 on 我的博客</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E5%8F%91%E7%83%AD%E8%86%9C/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>恒温杯垫的设计思考</title>
+      <link>http://localhost:1313/posts/constant-temperature-cup-mat/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/constant-temperature-cup-mat/</guid>
+      <description>&lt;p&gt;我想做一个自己控制温度的恒温杯垫。&lt;/p&gt;
+&lt;p&gt;一开始选发热膜，实测电阻大概 12.5Ω，尺寸、价格都要权衡。做大一点的发热膜会贵不少，所以要想好自己需要多大的加热区域。&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>我想做一个自己控制温度的恒温杯垫。</p>
+<p>一开始选发热膜，实测电阻大概 12.5Ω，尺寸、价格都要权衡。做大一点的发热膜会贵不少，所以要想好自己需要多大的加热区域。</p>
+<p>温控是重点。有两种思路：机械温控开关，或者 NTC 热敏电阻。机械开关简单好焊，但是温度到了才断开，降温之后要等很久才会重新加热；NTC 可以配合单片机做更灵活的温度控制，但是元件、焊接会麻烦一点。</p>
+<p>目标温度打算设在 50℃，切断温度大概 65℃，既可以保温，又不容易过热。电源打算用 12V 2A 的适配器，搭配 DC 母座，接线简单。</p>
+<p>这个项目还在慢慢完善，后面做好了，我会把测试效果、BOM 清单再写出来。</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

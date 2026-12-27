@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>3D打印 on 我的博客</title>
+    <link>http://localhost:1313/tags/3d%E6%89%93%E5%8D%B0/</link>
+    <description>Recent content in 3D打印 on 我的博客</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/3d%E6%89%93%E5%8D%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>拓竹 A1mini 打印 PLA&#43; 的一点心得</title>
+      <link>http://localhost:1313/posts/bambu-a1mini-pla-notes/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/bambu-a1mini-pla-notes/</guid>
+      <description>&lt;p&gt;最近一直在用拓竹 A1mini 做小东西，耗材用的是 PLA+。&lt;/p&gt;
+&lt;p&gt;PLA+ 比普通 PLA 韧性更好，不容易一掰就断，但也有小麻烦。我这边耗材是直接放在外面存放，没有干燥箱，偶尔会看到层纹变明显。如果打印出来层纹很重，优先看看耗材是不是受潮了。&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>最近一直在用拓竹 A1mini 做小东西，耗材用的是 PLA+。</p>
+<p>PLA+ 比普通 PLA 韧性更好，不容易一掰就断，但也有小麻烦。我这边耗材是直接放在外面存放，没有干燥箱，偶尔会看到层纹变明显。如果打印出来层纹很重，优先看看耗材是不是受潮了。</p>
+<p>打印的时候有一个很重要的点：不要直接照搬 PETG 的温度。PETG 温度高，换成 PLA 还继续用高温，很容易拉丝、溢料。拿到别人给的 PETG 模型，一定要先看材料建议，不要直接开打。</p>
+<p>还有成本的小估算，我平时打印的小件大多十几克，算下来耗材成本不高，适合自己做小零件、外壳、支架。</p>
+<p>打印完之后，别急着硬掰支撑，慢慢拆，不然很容易把模型边角弄坏。如果后面要做很多批量小物件，以后可以慢慢研究修模型、调整 GCode。</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
